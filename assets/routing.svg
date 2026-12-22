@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img"><title>Which rules apply to which prompt</title><desc>Every prompt gets the core rules. Image and video prompts add visual detail. App and agent prompts open app-prompts.md. Claude Opus 5.6 prompts can add four model-specific fixes.</desc><rect width="960" height="440" rx="14" fill="#FBF6EA"/><polygon points="34.0,160.0 240.0,160.0 240.0,278.0 34.0,278.0" fill="#F6D87A"/>
+<path d="M33.3 161.4Q136.2 159.2 239.5 159.2" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M35.0 159.7Q136.7 162.5 238.8 158.8" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M240.8 160.8Q242.0 218.5 238.9 279.2" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M240.1 160.6Q237.6 219.5 239.7 278.9" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M240.2 278.5Q139.6 278.1 32.4 278.5" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M239.7 278.9Q134.7 278.2 34.6 276.7" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M32.9 277.4Q33.1 219.0 33.1 161.0" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M34.3 277.9Q32.2 220.9 34.3 161.1" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<text x="137" y="212" font-family="'Segoe Print','Bradley Hand','Chalkboard SE','Comic Neue','Comic Sans MS',cursive" font-size="23" fill="#2B2D36" text-anchor="middle" font-weight="700">Your prompt</text>
+<text x="137" y="246" font-family="'Segoe Print','Bradley Hand','Chalkboard SE','Comic Neue','Comic Sans MS',cursive" font-size="19" fill="#2B2D36" text-anchor="middle">what is it for?</text>
+<path d="M249.5 219.2Q311.9 144.1 372.1 68.8" fill="none" stroke="#23696B" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M251.3 219.4Q311.3 145.1 370.5 67.1" fill="none" stroke="#23696B" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M373.2 68.9Q369.8 75.8 369.8 82.0" fill="none" stroke="#23696B" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M371.3 68.0Q368.9 73.5 370.9 83.9" fill="none" stroke="#23696B" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M372.4 69.4Q366.0 71.3 357.1 71.9" fill="none" stroke="#23696B" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M371.8 69.4Q363.3 69.7 356.6 73.5" fill="none" stroke="#23696B" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="386.0,26.0 926.0,26.0 926.0,110.0 386.0,110.0" fill="#FFFEFA"/>
+<path d="M386.7 25.0Q655.4 25.4 927.5 27.1" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M386.4 26.9Q658.0 27.0 926.3 27.4" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M925.1 27.1Q924.3 70.0 925.4 111.0" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M925.3 25.0Q924.5 68.1 925.6 109.6" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M926.5 108.8Q656.1 110.8 387.5 111.4" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M925.5 111.4Q655.1 112.4 385.1 110.0" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M384.6 109.0Q385.5 66.0 386.9 26.4" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M385.6 110.3Q385.9 65.4 387.0 27.2" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M386.5 36.2Q390.0 32.6 394.3 26.0" fill="none" stroke="#23696B" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M385.1 42.5Q397.0 34.8 403.7 27.1" fill="none" stroke="#23696B" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M385.4 52.7Q394.6 45.2 404.5 32.3" fill="none" stroke="#23696B" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M385.4 62.5Q396.1 51.1 406.3 41.6" fill="none" stroke="#23696B" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M386.3 70.8Q394.2 61.3 406.8 50.8" fill="none" stroke="#23696B" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M385.2 78.5Q395.4 71.7 406.6 59.4" fill="none" stroke="#23696B" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M384.7 89.0Q393.8 78.1 404.9 69.3" fill="none" stroke="#23696B" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M385.5 99.1Q396.3 88.0 405.5 79.6" fill="none" stroke="#23696B" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M384.5 107.2Q393.9 98.7 405.2 88.5" fill="none" stroke="#23696B" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M392.0 110.3Q401.3 104.3 405.7 96.6" fill="none" stroke="#23696B" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M400.7 110.6Q402.8 106.5 406.7 105.0" fill="none" stroke="#23696B" stroke-width="1.2" stroke-linecap="round"/>
+<text x="424" y="62" font-family="'Segoe Print','Bradley Hand','Chalkboard SE','Comic Neue','Comic Sans MS',cursive" font-size="21" fill="#23696B" text-anchor="start" font-weight="700">Any AI</text>
+<text x="424" y="92" font-family="'Segoe Print','Bradley Hand','Chalkboard SE','Comic Neue','Comic Sans MS',cursive" font-size="18" fill="#2B2D36" text-anchor="start">core rules: fill the gaps, invent nothing</text>
+<path d="M249.3 217.7Q309.9 193.1 370.9 168.4" fill="none" stroke="#23696B" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M248.6 217.5Q309.6 195.4 371.8 166.7" fill="none" stroke="#23696B" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M371.5 168.7Q365.5 174.7 362.8 180.6" fill="none" stroke="#23696B" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M373.3 167.5Q369.7 175.6 364.6 178.9" fill="none" stroke="#23696B" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M372.4 168.2Q364.2 166.6 356.1 164.9" fill="none" stroke="#23696B" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M371.5 168.5Q362.2 164.7 357.8 164.4" fill="none" stroke="#23696B" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="386.0,126.0 926.0,126.0 926.0,210.0 386.0,210.0" fill="#FFFEFA"/>
+<path d="M386.3 125.4Q658.3 127.4 924.7 125.9" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M386.5 126.5Q656.2 125.8 927.4 124.6" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M925.0 125.4Q924.5 166.4 926.5 211.1" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M927.1 126.7Q926.8 165.5 926.6 211.3" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M925.6 211.4Q656.6 212.1 385.2 209.8" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M926.3 210.0Q658.0 208.5 384.6 210.2" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M384.6 211.5Q385.4 165.8 386.4 126.5" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M385.8 209.4Q387.3 166.8 386.1 125.3" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M385.5 134.4Q389.0 132.7 396.1 124.5" fill="none" stroke="#23696B" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M386.9 143.7Q394.5 137.3 404.3 125.9" fill="none" stroke="#23696B" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M384.8 153.6Q395.3 143.4 405.9 134.1" fill="none" stroke="#23696B" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M384.6 161.0Q395.9 149.4 404.5 140.9" fill="none" stroke="#23696B" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M385.3 171.1Q397.5 159.3 404.8 150.6" fill="none" stroke="#23696B" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M386.7 179.7Q396.4 171.4 406.1 159.3" fill="none" stroke="#23696B" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M386.7 187.8Q396.2 178.7 406.6 167.6" fill="none" stroke="#23696B" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M384.8 197.8Q398.5 189.6 404.9 177.8" fill="none" stroke="#23696B" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M385.4 206.6Q394.6 194.7 405.7 185.7" fill="none" stroke="#23696B" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M393.4 211.1Q398.2 205.1 407.1 194.7" fill="none" stroke="#23696B" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M401.9 210.2Q402.0 207.4 407.4 204.7" fill="none" stroke="#23696B" stroke-width="1.2" stroke-linecap="round"/>
+<text x="424" y="162" font-family="'Segoe Print','Bradley Hand','Chalkboard SE','Comic Neue','Comic Sans MS',cursive" font-size="21" fill="#23696B" text-anchor="start" font-weight="700">Image or video</text>
+<text x="424" y="192" font-family="'Segoe Print','Bradley Hand','Chalkboard SE','Comic Neue','Comic Sans MS',cursive" font-size="18" fill="#2B2D36" text-anchor="start">subject, setting, light, style, camera</text>
+<path d="M250.1 219.8Q310.3 245.0 372.5 267.9" fill="none" stroke="#23696B" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M249.2 218.4Q312.9 241.6 372.7 269.5" fill="none" stroke="#23696B" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M372.6 268.4Q365.3 269.4 356.2 269.7" fill="none" stroke="#23696B" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M371.7 266.8Q364.4 267.4 356.9 269.7" fill="none" stroke="#23696B" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M371.2 268.2Q367.8 260.6 364.5 255.6" fill="none" stroke="#23696B" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M373.3 266.9Q369.7 260.4 362.1 256.2" fill="none" stroke="#23696B" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="386.0,226.0 926.0,226.0 926.0,310.0 386.0,310.0" fill="#FFFEFA"/>
+<path d="M386.1 224.5Q654.6 224.3 925.4 227.0" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M386.0 226.9Q656.4 226.3 925.6 224.6" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M926.0 225.9Q925.9 268.0 925.9 311.3" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M925.9 226.6Q927.3 269.7 925.7 310.5" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M927.2 310.8Q657.5 309.2 386.4 311.0" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M924.6 311.0Q654.2 308.4 384.9 311.6" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M387.5 310.2Q384.5 267.2 385.6 226.9" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M385.1 309.7Q385.3 270.2 384.5 225.0" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M385.7 235.8Q388.3 231.4 394.4 226.1" fill="none" stroke="#23696B" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M385.5 245.3Q397.3 236.1 403.4 226.8" fill="none" stroke="#23696B" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M385.1 252.1Q398.6 244.1 406.9 234.1" fill="none" stroke="#23696B" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M386.5 261.2Q393.8 251.2 407.1 241.0" fill="none" stroke="#23696B" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M384.8 271.5Q395.9 262.4 404.9 251.7" fill="none" stroke="#23696B" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M385.9 278.9Q398.3 270.4 407.5 260.3" fill="none" stroke="#23696B" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M384.7 288.5Q395.9 278.7 405.0 267.6" fill="none" stroke="#23696B" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M384.8 298.5Q396.3 285.7 404.5 277.7" fill="none" stroke="#23696B" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M386.2 308.3Q398.1 294.6 405.3 288.1" fill="none" stroke="#23696B" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M391.3 310.7Q401.3 303.6 404.4 295.5" fill="none" stroke="#23696B" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M399.6 310.0Q405.4 308.3 405.8 305.6" fill="none" stroke="#23696B" stroke-width="1.2" stroke-linecap="round"/>
+<text x="424" y="262" font-family="'Segoe Print','Bradley Hand','Chalkboard SE','Comic Neue','Comic Sans MS',cursive" font-size="21" fill="#23696B" text-anchor="start" font-weight="700">App or agent</text>
+<text x="424" y="292" font-family="'Segoe Print','Bradley Hand','Chalkboard SE','Comic Neue','Comic Sans MS',cursive" font-size="18" fill="#2B2D36" text-anchor="start">opens app-prompts.md</text>
+<path d="M250.7 219.0Q312.2 292.1 372.7 367.0" fill="none" stroke="#C4512D" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M248.5 218.9Q310.4 293.4 370.8 369.2" fill="none" stroke="#C4512D" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M373.0 366.6Q366.4 367.6 359.0 361.9" fill="none" stroke="#C4512D" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M371.2 366.6Q362.8 365.3 357.7 363.8" fill="none" stroke="#C4512D" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M371.8 366.6Q371.3 362.8 370.7 351.6" fill="none" stroke="#C4512D" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M372.2 368.8Q370.8 360.8 370.1 352.2" fill="none" stroke="#C4512D" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="386.0,326.0 926.0,326.0 926.0,410.0 386.0,410.0" fill="#FFFEFA"/>
+<path d="M386.2 327.6Q657.8 325.4 925.8 325.5" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M386.4 325.0Q654.0 325.0 925.1 325.4" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M927.5 324.7Q924.4 366.8 924.4 410.8" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M924.5 327.3Q927.8 368.0 926.6 409.5" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M927.2 408.9Q654.9 410.3 385.4 410.9" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M925.5 408.8Q654.7 411.7 387.2 411.3" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M386.4 409.8Q386.9 368.6 387.1 325.1" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M384.5 411.2Q388.4 367.1 386.0 327.0" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M385.9 335.8Q388.5 331.7 395.3 326.4" fill="none" stroke="#C4512D" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M385.3 344.2Q395.2 332.5 405.5 325.9" fill="none" stroke="#C4512D" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M385.9 351.4Q393.6 340.7 406.9 332.9" fill="none" stroke="#C4512D" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M385.5 362.9Q394.6 351.4 406.5 341.7" fill="none" stroke="#C4512D" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M387.2 370.2Q393.8 361.2 406.6 349.9" fill="none" stroke="#C4512D" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M386.1 380.1Q394.3 369.8 406.9 361.0" fill="none" stroke="#C4512D" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M386.8 389.9Q395.0 380.0 405.9 369.8" fill="none" stroke="#C4512D" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M386.1 396.5Q393.5 387.1 405.7 378.3" fill="none" stroke="#C4512D" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M385.8 407.7Q394.0 397.2 404.7 386.4" fill="none" stroke="#C4512D" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M393.1 409.4Q396.4 405.4 406.9 395.2" fill="none" stroke="#C4512D" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M401.7 411.5Q403.7 407.0 406.6 404.5" fill="none" stroke="#C4512D" stroke-width="1.2" stroke-linecap="round"/>
+<text x="424" y="362" font-family="'Segoe Print','Bradley Hand','Chalkboard SE','Comic Neue','Comic Sans MS',cursive" font-size="21" fill="#C4512D" text-anchor="start" font-weight="700">Claude Opus 5.6</text>
+<text x="424" y="392" font-family="'Segoe Print','Bradley Hand','Chalkboard SE','Comic Neue','Comic Sans MS',cursive" font-size="18" fill="#2B2D36" text-anchor="start">up to four fixes for that model</text></svg>

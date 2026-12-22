@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" width="960" height="330" role="img"><title>The five gaps the skill looks for</title><desc>Five cards: Goal, what is it for; Context, what must it know; Result, what does done look like; Limits, what must not change; Check, how is it verified.</desc><rect width="960" height="330" rx="14" fill="#FBF6EA"/><text x="480" y="46" font-family="'Segoe Print','Bradley Hand','Chalkboard SE','Comic Neue','Comic Sans MS',cursive" font-size="25" fill="#2B2D36" text-anchor="middle" font-weight="700">What would the AI have to guess?</text>
+<polygon points="30.0,78.0 198.0,78.0 198.0,300.0 30.0,300.0" fill="#FFFEFA"/>
+<path d="M31.5 78.5Q113.9 78.0 197.2 77.4" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M30.3 77.2Q115.7 75.5 198.1 77.7" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M196.6 78.3Q198.4 187.1 198.7 300.2" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M197.1 77.2Q196.9 190.8 196.7 301.4" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M197.8 298.5Q113.0 301.4 31.3 299.3" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M197.7 300.9Q113.1 298.6 30.9 300.1" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M28.6 300.7Q29.0 189.2 31.3 77.6" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M28.8 301.1Q28.4 190.0 31.0 77.6" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M146.2 127.3Q148.7 136.0 146.0 144.2Q143.4 152.4 137.2 158.5Q131.1 164.5 122.6 166.8Q114.0 169.2 105.7 167.2Q97.5 165.2 91.5 158.9Q85.5 152.5 82.5 144.2Q79.4 136.0 81.9 127.8Q84.3 119.6 90.4 113.6Q96.4 107.6 105.2 104.4Q114.0 101.3 122.4 104.2Q130.8 107.0 137.2 112.8Q143.7 118.7 146.2 127.3" fill="none" stroke="#2B2D36" stroke-width="2.2"/>
+<path d="M145.8 127.6Q147.8 136.0 145.8 144.6Q143.7 153.1 137.2 159.7Q130.6 166.3 122.3 168.1Q114.0 169.8 105.4 168.1Q96.8 166.5 91.1 159.5Q85.5 152.6 82.9 144.3Q80.3 136.0 82.6 127.8Q84.9 119.6 91.1 113.3Q97.2 106.9 105.6 104.2Q114.0 101.5 122.2 103.9Q130.5 106.3 137.1 112.7Q143.8 119.2 145.8 127.6" fill="none" stroke="#2B2D36" stroke-width="2.2"/>
+<path d="M133.4 130.6Q135.2 136.0 134.0 141.3Q132.9 146.5 128.9 150.1Q124.9 153.7 119.4 155.9Q114.0 158.1 108.7 155.9Q103.4 153.6 99.7 150.2Q96.0 146.8 94.7 141.4Q93.4 136.0 94.5 130.6Q95.6 125.2 99.3 122.0Q102.9 118.7 108.5 116.7Q114.0 114.6 119.2 116.2Q124.4 117.8 128.0 121.4Q131.6 125.1 133.4 130.6" fill="none" stroke="#2B2D36" stroke-width="2.2"/>
+<path d="M133.5 130.8Q135.7 136.0 134.3 141.5Q132.9 147.1 128.6 150.2Q124.3 153.3 119.1 154.9Q114.0 156.4 108.7 155.0Q103.4 153.5 99.8 150.1Q96.2 146.6 94.8 141.3Q93.4 136.0 94.4 130.9Q95.3 125.8 99.6 121.6Q103.8 117.4 108.9 116.7Q114.0 115.9 119.5 116.6Q125.0 117.4 128.1 121.4Q131.3 125.5 133.5 130.8" fill="none" stroke="#2B2D36" stroke-width="2.2"/>
+<path d="M121.4 133.8Q121.0 136.0 121.3 138.0Q121.6 140.0 119.8 141.8Q118.1 143.7 116.1 144.3Q114.0 145.0 112.1 143.5Q110.3 142.0 108.4 141.2Q106.5 140.5 106.3 138.3Q106.2 136.0 107.1 134.2Q108.0 132.4 109.1 130.6Q110.3 128.8 112.1 128.4Q114.0 128.1 116.1 128.6Q118.3 129.1 120.0 130.3Q121.8 131.5 121.4 133.8" fill="none" stroke="#C4512D" stroke-width="2.2"/>
+<path d="M121.5 134.2Q122.3 136.0 121.2 138.0Q120.1 140.1 118.8 142.0Q117.6 143.9 115.8 144.4Q114.0 144.9 112.1 144.3Q110.2 143.6 108.4 142.0Q106.6 140.3 105.8 138.2Q105.0 136.0 106.1 133.8Q107.1 131.6 108.3 130.7Q109.5 129.8 111.8 129.5Q114.0 129.2 115.9 128.9Q117.8 128.7 119.2 130.6Q120.6 132.5 121.5 134.2" fill="none" stroke="#C4512D" stroke-width="2.2"/>
+<path d="M161.4 100.2Q141.2 115.0 120.5 134.3" fill="none" stroke="#C4512D" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M163.5 99.3Q140.7 116.0 120.3 133.4" fill="none" stroke="#C4512D" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M120.1 132.2Q120.9 124.4 124.2 120.5" fill="none" stroke="#C4512D" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M120.6 134.4Q124.0 124.1 125.4 120.5" fill="none" stroke="#C4512D" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M118.9 132.7Q125.0 132.0 133.2 130.3" fill="none" stroke="#C4512D" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M119.0 132.3Q123.9 132.5 133.9 130.3" fill="none" stroke="#C4512D" stroke-width="2.8" stroke-linecap="round"/>
+<text x="114" y="215" font-family="'Segoe Print','Bradley Hand','Chalkboard SE','Comic Neue','Comic Sans MS',cursive" font-size="22" fill="#23696B" text-anchor="middle" font-weight="700">Goal</text>
+<text x="114" y="249" font-family="'Segoe Print','Bradley Hand','Chalkboard SE','Comic Neue','Comic Sans MS',cursive" font-size="18" fill="#2B2D36" text-anchor="middle">what is</text>
+<text x="114" y="276" font-family="'Segoe Print','Bradley Hand','Chalkboard SE','Comic Neue','Comic Sans MS',cursive" font-size="18" fill="#2B2D36" text-anchor="middle">it for?</text>
+<polygon points="213.0,78.0 381.0,78.0 381.0,300.0 213.0,300.0" fill="#FFFEFA"/>
+<path d="M214.2 78.0Q296.2 80.4 381.4 78.3" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M212.3 76.5Q294.9 77.5 379.9 78.2" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M380.0 79.3Q382.9 189.9 381.4 300.5" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M381.2 76.7Q383.5 188.9 380.0 300.8" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M382.4 299.5Q298.7 298.3 213.5 300.5" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M379.5 299.4Q295.7 302.0 212.2 298.5" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M214.4 298.7Q211.4 187.4 212.7 78.5" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M212.2 300.2Q215.5 188.9 212.1 76.6" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="255.0,112.0 283.0,112.0 291.0,122.0 339.0,122.0 339.0,168.0 255.0,168.0" fill="#F6D87A"/>
+<path d="M255.4 113.2Q271.0 112.0 282.2 112.2" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M254.0 110.7Q269.1 113.8 282.8 112.4" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M284.1 112.3Q285.0 114.6 291.9 120.8" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M283.7 110.5Q288.4 118.9 292.3 122.8" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M292.1 121.2Q315.8 121.8 340.2 123.6" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M289.5 122.8Q316.8 123.1 340.6 123.1" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M337.9 121.3Q340.9 143.7 339.1 167.1" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M339.9 121.2Q337.0 142.9 337.4 168.2" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M340.2 166.4Q296.1 169.2 254.0 167.1" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M338.4 166.6Q299.1 169.0 255.8 166.4" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M254.8 167.6Q255.8 138.9 255.1 112.1" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M256.1 167.7Q256.5 138.0 255.9 111.3" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M253.7 133.1Q299.0 131.4 339.0 131.3" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M256.4 131.7Q297.9 130.4 340.2 133.2" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<text x="297" y="215" font-family="'Segoe Print','Bradley Hand','Chalkboard SE','Comic Neue','Comic Sans MS',cursive" font-size="22" fill="#23696B" text-anchor="middle" font-weight="700">Context</text>
+<text x="297" y="249" font-family="'Segoe Print','Bradley Hand','Chalkboard SE','Comic Neue','Comic Sans MS',cursive" font-size="18" fill="#2B2D36" text-anchor="middle">what must</text>
+<text x="297" y="276" font-family="'Segoe Print','Bradley Hand','Chalkboard SE','Comic Neue','Comic Sans MS',cursive" font-size="18" fill="#2B2D36" text-anchor="middle">it know?</text>
+<polygon points="396.0,78.0 564.0,78.0 564.0,300.0 396.0,300.0" fill="#FFFEFA"/>
+<path d="M395.4 79.4Q480.4 75.5 563.5 79.1" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M395.5 76.9Q477.9 80.3 563.7 77.1" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M564.9 77.5Q563.1 188.5 564.5 298.7" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M564.4 78.6Q565.6 187.3 563.7 298.4" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M565.3 298.9Q481.0 301.8 395.2 299.8" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M563.9 300.4Q480.2 297.4 396.2 300.8" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M397.0 301.3Q395.1 187.7 395.7 78.2" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M394.5 300.8Q398.2 190.6 395.2 78.4" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="452.0,100.0 508.0,100.0 508.0,172.0 452.0,172.0" fill="#FFFEFA"/>
+<path d="M450.9 99.5Q477.6 100.3 508.2 98.6" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M452.3 98.7Q481.2 98.9 509.6 99.6" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M506.4 101.0Q509.9 134.6 508.8 172.6" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M506.9 98.6Q509.9 137.4 507.8 172.3" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M509.1 171.7Q478.5 171.7 452.0 170.7" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M507.1 172.5Q482.4 172.3 452.4 171.8" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M452.5 171.2Q449.8 137.7 453.0 101.0" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M452.9 173.4Q451.1 137.8 453.2 101.4" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M462.1 115.8Q482.1 116.1 497.2 117.6" fill="none" stroke="#2B2D36" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M462.1 129.5Q480.7 130.5 497.4 128.5" fill="none" stroke="#2B2D36" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M466.9 151.7Q473.1 156.8 476.1 163.1" fill="none" stroke="#23696B" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M465.8 151.7Q469.9 155.8 475.4 161.2" fill="none" stroke="#23696B" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M477.5 162.0Q486.2 153.4 497.7 141.0" fill="none" stroke="#23696B" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M477.3 162.0Q488.3 149.6 497.3 138.7" fill="none" stroke="#23696B" stroke-width="3.2" stroke-linecap="round"/>
+<text x="480" y="215" font-family="'Segoe Print','Bradley Hand','Chalkboard SE','Comic Neue','Comic Sans MS',cursive" font-size="22" fill="#23696B" text-anchor="middle" font-weight="700">Result</text>
+<text x="480" y="249" font-family="'Segoe Print','Bradley Hand','Chalkboard SE','Comic Neue','Comic Sans MS',cursive" font-size="18" fill="#2B2D36" text-anchor="middle">what does</text>
+<text x="480" y="276" font-family="'Segoe Print','Bradley Hand','Chalkboard SE','Comic Neue','Comic Sans MS',cursive" font-size="18" fill="#2B2D36" text-anchor="middle">done mean?</text>
+<polygon points="579.0,78.0 747.0,78.0 747.0,300.0 579.0,300.0" fill="#FFFEFA"/>
+<path d="M579.4 78.7Q665.2 77.1 747.8 78.7" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M579.7 76.8Q660.6 77.6 747.2 77.7" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M746.9 78.2Q746.0 191.1 748.3 299.7" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M747.7 77.6Q748.8 189.6 748.3 298.9" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M747.2 298.5Q663.1 298.5 579.0 299.2" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M746.0 299.9Q662.5 299.4 578.4 300.0" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M577.8 301.6Q580.5 191.5 578.7 77.0" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M578.6 298.5Q577.4 188.4 578.9 78.7" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="623.0,170.0 623.0,116.0 636.0,102.0 649.0,116.0 649.0,170.0" fill="#FFFEFA"/>
+<path d="M622.0 170.4Q622.2 142.4 622.0 115.6" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M623.8 170.3Q624.2 144.0 623.3 115.4" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M624.5 117.4Q628.9 106.8 637.6 100.8" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M624.0 117.6Q630.1 107.0 637.5 103.5" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M636.0 103.1Q643.0 110.1 648.9 115.4" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M637.4 102.8Q644.8 107.4 650.1 114.7" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M648.5 116.8Q651.5 141.9 648.2 168.8" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M649.1 114.8Q650.2 141.2 648.4 170.3" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M650.0 169.6Q636.0 170.3 624.4 168.6" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M649.6 168.9Q636.5 169.5 622.5 168.9" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="650.0,170.0 650.0,116.0 663.0,102.0 676.0,116.0 676.0,170.0" fill="#FFFEFA"/>
+<path d="M649.8 171.1Q651.6 141.5 650.0 117.4" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M651.0 169.8Q651.8 142.3 651.6 116.3" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M651.3 115.6Q654.7 106.5 664.5 101.7" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M650.7 117.0Q654.1 110.8 663.4 102.3" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M663.6 102.8Q668.9 109.6 676.7 116.6" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M662.8 101.7Q670.1 106.7 674.6 115.1" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M675.5 116.8Q673.8 141.6 675.1 170.6" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M676.8 115.2Q675.3 140.8 675.7 170.0" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M674.9 170.6Q664.4 169.2 648.7 170.6" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M675.4 168.8Q661.6 170.7 650.0 169.8" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="677.0,170.0 677.0,116.0 690.0,102.0 703.0,116.0 703.0,170.0" fill="#FFFEFA"/>
+<path d="M676.3 171.4Q676.5 143.5 676.9 116.0" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M677.1 170.6Q677.2 141.7 678.1 117.3" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M676.4 115.7Q684.6 106.5 691.6 102.5" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M678.0 116.1Q684.0 109.7 688.7 101.0" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M690.0 101.7Q697.2 110.0 702.0 115.2" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M689.6 102.3Q695.0 109.5 703.8 116.4" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M704.0 117.5Q702.4 141.5 703.1 170.1" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M703.7 115.7Q701.8 144.8 704.4 171.4" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M704.0 170.1Q688.5 172.3 678.0 169.9" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M701.7 169.4Q687.8 171.6 676.1 169.6" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M613.5 133.2Q665.6 136.5 714.5 135.6" fill="none" stroke="#C4512D" stroke-width="3" stroke-linecap="round"/>
+<path d="M614.2 135.2Q661.9 135.2 712.5 135.3" fill="none" stroke="#C4512D" stroke-width="3" stroke-linecap="round"/>
+<path d="M614.0 152.6Q664.8 153.0 711.4 155.0" fill="none" stroke="#C4512D" stroke-width="3" stroke-linecap="round"/>
+<path d="M612.2 154.7Q661.3 154.4 712.1 154.8" fill="none" stroke="#C4512D" stroke-width="3" stroke-linecap="round"/>
+<text x="663" y="215" font-family="'Segoe Print','Bradley Hand','Chalkboard SE','Comic Neue','Comic Sans MS',cursive" font-size="22" fill="#23696B" text-anchor="middle" font-weight="700">Limits</text>
+<text x="663" y="249" font-family="'Segoe Print','Bradley Hand','Chalkboard SE','Comic Neue','Comic Sans MS',cursive" font-size="18" fill="#2B2D36" text-anchor="middle">what must</text>
+<text x="663" y="276" font-family="'Segoe Print','Bradley Hand','Chalkboard SE','Comic Neue','Comic Sans MS',cursive" font-size="18" fill="#2B2D36" text-anchor="middle">not change?</text>
+<polygon points="762.0,78.0 930.0,78.0 930.0,300.0 762.0,300.0" fill="#FFFEFA"/>
+<path d="M760.7 76.6Q847.8 79.7 931.4 78.8" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M762.3 79.2Q843.8 79.3 930.2 77.1" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M929.2 78.0Q931.0 187.3 931.0 298.4" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M929.8 76.5Q928.9 186.7 929.1 299.0" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M930.7 301.5Q846.7 298.8 762.3 298.9" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M931.1 301.4Q843.5 299.8 763.0 301.6" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M760.8 300.2Q762.6 187.5 760.8 79.2" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M763.0 299.7Q761.7 187.7 760.9 77.0" fill="none" stroke="#2B2D36" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M864.9 123.3Q866.9 130.0 865.0 137.0Q863.0 143.9 857.3 149.2Q851.6 154.4 844.8 156.0Q838.0 157.7 830.7 156.1Q823.5 154.4 818.1 149.0Q812.8 143.5 811.0 136.8Q809.2 130.0 811.8 122.9Q814.4 115.7 819.1 111.2Q823.7 106.8 830.9 104.9Q838.0 103.0 844.8 104.3Q851.6 105.5 857.2 111.0Q862.9 116.5 864.9 123.3" fill="none" stroke="#2B2D36" stroke-width="2.2"/>
+<path d="M864.4 122.8Q867.1 130.0 864.8 136.9Q862.5 143.9 857.5 149.0Q852.6 154.1 845.3 155.9Q838.0 157.7 830.9 155.7Q823.7 153.6 818.8 148.8Q813.8 144.0 812.2 137.0Q810.5 130.0 811.9 122.9Q813.4 115.8 818.5 110.3Q823.6 104.7 830.8 103.4Q838.0 102.0 845.0 103.4Q852.0 104.8 856.8 110.2Q861.7 115.7 864.4 122.8" fill="none" stroke="#2B2D36" stroke-width="2.2"/>
+<path d="M858.3 151.1Q871.5 161.8 883.4 172.9" fill="none" stroke="#2B2D36" stroke-width="5" stroke-linecap="round"/>
+<path d="M860.3 152.2Q870.7 164.4 882.9 174.4" fill="none" stroke="#2B2D36" stroke-width="5" stroke-linecap="round"/>
+<path d="M825.2 129.7Q829.3 134.3 835.2 139.9" fill="none" stroke="#23696B" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M825.0 130.0Q829.7 137.1 835.8 140.8" fill="none" stroke="#23696B" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M836.6 140.4Q841.8 128.2 850.5 120.4" fill="none" stroke="#23696B" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M834.9 141.1Q841.6 132.0 851.9 119.3" fill="none" stroke="#23696B" stroke-width="3.2" stroke-linecap="round"/>
+<text x="846" y="215" font-family="'Segoe Print','Bradley Hand','Chalkboard SE','Comic Neue','Comic Sans MS',cursive" font-size="22" fill="#23696B" text-anchor="middle" font-weight="700">Check</text>
+<text x="846" y="249" font-family="'Segoe Print','Bradley Hand','Chalkboard SE','Comic Neue','Comic Sans MS',cursive" font-size="18" fill="#2B2D36" text-anchor="middle">how is it</text>
+<text x="846" y="276" font-family="'Segoe Print','Bradley Hand','Chalkboard SE','Comic Neue','Comic Sans MS',cursive" font-size="18" fill="#2B2D36" text-anchor="middle">verified?</text></svg>
