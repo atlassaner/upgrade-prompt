@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/cat.webp" alt="A blocky black cat with a curled tail, on a dithered lavender background" width="300">
+<img src="assets/cat.png" alt="A blocky black cat with a curled tail, cut out of a pale ASCII-style texture" width="300">
 
 # upgrade-prompt
 
