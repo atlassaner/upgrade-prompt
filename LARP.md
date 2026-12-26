@@ -14,3 +14,4 @@ One commit per line. No purpose whatsoever.
 10. Fought a trailing space.
 11. The trailing space won.
 12. Rested at a campfire. Restored 2 HP.
+13. Cast Rewrite Prompt. It was super clear.
