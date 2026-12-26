@@ -16,3 +16,4 @@ One commit per line. No purpose whatsoever.
 12. Rested at a campfire. Restored 2 HP.
 13. Cast Rewrite Prompt. It was super clear.
 14. Met a wizard who only speaks in bullets.
+15. He had four. The guard sent him back.
