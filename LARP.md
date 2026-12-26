@@ -9,3 +9,4 @@ One commit per line. No purpose whatsoever.
 5. Rolled for initiative. Got a 3.
 6. Befriended the blocky black cat.
 7. The cat now leads the party.
+8. Found a [placeholder] in a chest.
