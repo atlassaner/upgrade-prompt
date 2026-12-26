@@ -7,3 +7,4 @@ One commit per line. No purpose whatsoever.
 3. The quest was a README.
 4. Equipped a mechanical keyboard.
 5. Rolled for initiative. Got a 3.
+6. Befriended the blocky black cat.
