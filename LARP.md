@@ -8,3 +8,4 @@ One commit per line. No purpose whatsoever.
 4. Equipped a mechanical keyboard.
 5. Rolled for initiative. Got a 3.
 6. Befriended the blocky black cat.
+7. The cat now leads the party.
