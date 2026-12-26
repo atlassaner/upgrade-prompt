@@ -10,3 +10,4 @@ One commit per line. No purpose whatsoever.
 6. Befriended the blocky black cat.
 7. The cat now leads the party.
 8. Found a [placeholder] in a chest.
+9. Refused to invent what it was.
