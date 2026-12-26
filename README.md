@@ -46,11 +46,17 @@ This is real output from a test run. Your wording will vary.
 
 ## 02 // install
 
-You need [Claude Code](https://code.claude.com/docs/en/overview) and Git. This command works in PowerShell, macOS and Linux terminals:
+You need [Claude Code](https://code.claude.com/docs/en/overview), Git and Python 3. On Windows, Git for Windows also supplies the Bash that the format check runs in. These commands work in PowerShell, macOS and Linux terminals:
 
 ```sh
 git clone https://github.com/atlassaner/upgrade-prompt "$HOME/.claude/skills/upgrade-prompt"
+mkdir "$HOME/.claude/agents"
+cp "$HOME/.claude/skills/upgrade-prompt/agents/upgrade-prompt.md" "$HOME/.claude/agents/upgrade-prompt.md"
 ```
+
+If `mkdir` says the folder already exists, carry on.
+
+The last command installs the small agent that runs the skill. Without it, the skill still works, but nothing checks the reply's format and the skill isn't limited to reading files.
 
 Start a new Claude Code session and type `/upgrade-prompt` followed by your prompt. To update later:
 
@@ -58,9 +64,13 @@ Start a new Claude Code session and type `/upgrade-prompt` followed by your prom
 git -C "$HOME/.claude/skills/upgrade-prompt" pull
 ```
 
+Then run the `cp` command again, in case the agent file changed.
+
 If you already have a skill in that folder, move it somewhere else first.
 
 ## 03 // how it works
+
+The skill runs on Claude Haiku 5.5 in a separate context, so the rewriting doesn't use your main model or fill up your conversation. It can't see that conversation either, so include everything the prompt needs. When the reply is ready, a script checks it: one code block, at most three bullets and at most three placeholders. A reply that fails is sent back once.
 
 The skill looks for what the AI would otherwise have to guess, and fixes only that. A prompt with no gaps comes back unchanged.
 
@@ -78,12 +88,12 @@ When an important fact is missing, you get a `[placeholder]` to fill in. The ski
 
 ### Different prompts get different rules
 
-![Sketch: your prompt branches four ways. Any AI gets the core rules. Image or video adds subject, setting, light, style and camera. App or agent opens app-prompts.md. Claude Opus 5.6 can get up to four fixes for that model.](assets/routing.svg)
+![Sketch: your prompt branches four ways. Any AI gets the core rules. Image or video adds subject, setting, light, style and camera. App or agent opens app-agents.md. Claude Opus 5.6 can get up to four fixes for that model.](assets/routing.svg)
 
 - **Any AI:** the core rules work for prompts to Claude, ChatGPT, Gemini and others.
 - **Image or video:** it fills in visual details, such as composition and lighting.
-- **App or agent:** it opens [`app-prompts.md`](app-prompts.md), which matches common problems to fixes. Everyday prompts never load that file.
-- **Claude Opus 5.6:** it can add fixes for polished visuals, number-only answers, strict word limits and full-detail work. They apply only when the prompt is for that model.
+- **App or agent:** it opens [`app-agents.md`](references/app-agents.md), which matches common problems to fixes, and copies any safety text it needs from [`verbatim-snippets.md`](references/verbatim-snippets.md). Everyday prompts never load those files.
+- **Claude Opus 5.6:** it can add fixes for polished visuals, number-only answers, strict word limits and full-detail work. They apply only when you say the prompt is for that model.
 
 ## 04 // more ways to use it
 
@@ -101,18 +111,25 @@ Name the AI you're writing for if you can, because some fixes depend on it.
 
 - Run your prompt, even if the prompt says "build" or "delete".
 - Edit your application's code. It rewrites prompt text that you give it.
+- Catch every mistake. The script checks the format, not the content, and the skill sometimes adds a number you didn't give, such as a word limit. Read the prompt before you use it.
 - Guarantee a better answer. It removes guesswork, but the result still depends on the AI and the details you fill in.
 
 ## 06 // how it was tested
 
-By hand, on a small set of sample prompts run with Claude Opus 5.6. They checked that model-specific fixes appear only for the right model, that a plain-page request doesn't get the visuals fix, and that required safety text is copied word for word. The tests compared rewritten prompts, not the answers those prompts produce. There is no automated test suite.
+By hand, with a few sample prompts run on Claude Haiku 5.5 in Claude Code 2.1.358 on Windows. They checked that the reply keeps its format, that a request to create a file is rewritten and not carried out, that the medication safety text is copied word for word, and that the script sends back a reply with too many placeholders. The model-specific fixes were tested only in the earlier version, which ran on Claude Opus 5.6. The tests looked at rewritten prompts, not the answers those prompts produce.
+
+The format check has its own tests: `python scripts/test_validate_output.py`.
 
 ## 07 // what's in here
 
 | File | Purpose |
 |---|---|
 | [`SKILL.md`](SKILL.md) | The skill: core rules, model fixes and reply format |
-| [`app-prompts.md`](app-prompts.md) | Extra guidance for app and agent prompts |
+| [`references/app-agents.md`](references/app-agents.md) | Extra guidance for app and agent prompts |
+| [`references/verbatim-snippets.md`](references/verbatim-snippets.md) | Safety text and Opus 5.6 instructions quoted from Anthropic's guides |
+| [`agents/upgrade-prompt.md`](agents/upgrade-prompt.md) | The agent that runs the skill and triggers the format check |
+| [`scripts/validate_output.py`](scripts/validate_output.py) | The format check |
+| [`scripts/test_validate_output.py`](scripts/test_validate_output.py) | Tests for the format check |
 | [`LICENSE`](LICENSE) | MIT |
 | [`assets/draw.py`](assets/draw.py) | Draws the sketches on this page, using only Python's standard library |
 
@@ -127,10 +144,10 @@ The rules are based on these pages of Anthropic's documentation, read on 21 Dece
 - [Context windows](https://platform.claude.com/docs/en/build-with-claude/context-windows)
 - [Define success criteria and build evaluations](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests)
 
-The rules are written in this project's own words, except for short quoted instructions from the Opus 5.6 guide. Anthropic's pages are linked, not copied here. They may change after that date, so trust them over this skill where the two differ.
+The rules are written in this project's own words, except for short quoted instructions in `SKILL.md` and the 14 blocks in `verbatim-snippets.md`, which are copied word for word from Anthropic's guides. The pages may change after that date, so trust them over this skill where the two differ.
 
 Claude is a trademark of Anthropic.
 
 ## 09 // license
 
-[MIT](LICENSE). It covers this project's own work, not the header image or the lines quoted from Anthropic's guide.
+[MIT](LICENSE). It covers this project's own work, not the header image or the text quoted from Anthropic's guides.

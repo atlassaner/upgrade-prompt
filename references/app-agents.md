@@ -2,17 +2,12 @@
 
 For system prompts and agent instructions that run through an API. Fix a behavior only if the user reports it or the prompt clearly invites it. Each added rule costs tokens and can have side effects, so never add the whole list.
 
-"Exact text" means wording Anthropic tested. Copy it from Anthropic's live page, in the Markdown version so nothing is reworded:
-
-- **Opus guide:** https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6.md
-- **General guide:** https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices.md
-
-If you cannot open the page, give the user the link and say the block is missing. Do not recreate it from memory.
+Exact text lives in `verbatim-snippets.md`, next to this file. Read it before you add a medication block, the financial records block or any row marked *, and copy the block word for word. Never recreate one from memory or fetch it from the web.
 
 ## Always check
 
-- **Medicine doses:** if people might ask the app about them, it needs the medication block for its exact model, word for word (general guide, "Medication dosing").
-- **Payments, account numbers, customer records or figures others rely on:** add the financial records block word for word (general guide, "Payments, account numbers, and financial records"). It stops the model sending any payment. If the agent is meant to pay, follow that section's instructions on which two sentences to leave out. Say that a person should approve each payment call, because a prompt enforces nothing.
+- **Medicine doses:** if people might ask the app about them, it needs the medication block for its exact model, word for word. If the user did not name the model, use the Claude Opus 5.6 block and say in a bullet that it must be swapped for the matching one if the app calls another model.
+- **Payments, account numbers, customer records or figures others rely on:** add the financial records block word for word. It stops the model sending any payment. If the agent is meant to pay, leave out the two sentences named above that block. Say that a person should approve each payment call, because a prompt enforces nothing.
 - **Rules that must always hold:** put them in the prompt, and tell the user to enforce them in code too.
 - **Requests to write out reasoning:** remove them. Newer Claude models can refuse. Use the thinking setting instead.
 
@@ -41,7 +36,7 @@ If you cannot open the page, give the user the link and say the block is missing
 
 ## Claude Opus 5.6 only
 
-Use the exact text from the Opus guide for rows marked *.
+Use these only when the user says the app runs on Claude Opus 5.6. For rows marked *, copy the exact text from `verbatim-snippets.md`.
 
 | Problem | Fix | Cost |
 |---|---|---|
@@ -54,9 +49,9 @@ Use the exact text from the Opus guide for rows marked *.
 | Hard-to-follow writing | Remove old style rules, such as dropping grammar to be brief | None reported |
 | Time estimates assume the AI does the work | Say so if people will do it | None |
 
-## Settings to mention
+## Runtime settings
 
-These are not prompt text. Mention one below the prompt only if it bears on the user's problem.
+These are not prompt text. Mention one in a bullet below the prompt only if it bears on the user's problem.
 
 - **Effort (Opus 5.6):** start at `medium` and test other levels, `low` included.
 - **Long coding turns cut off (Opus 5.6):** set `max_tokens` to 128,000 and stream the response.

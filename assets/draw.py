@@ -131,13 +131,13 @@ def gaps():
 
 def routing():
     s = Sketch("routing", 960, 440, "Which rules apply to which prompt",
-               "Every prompt gets the core rules. Image and video prompts add visual detail. App and agent prompts open app-prompts.md. Claude Opus 5.6 prompts can add four model-specific fixes.")
+               "Every prompt gets the core rules. Image and video prompts add visual detail. App and agent prompts open app-agents.md. Claude Opus 5.6 prompts can add four model-specific fixes.")
     s.box(34, 160, 206, 118, SUN)
     s.text(137, 212, "Your prompt", 23, anchor="middle", bold=True)
     s.text(137, 246, "what is it for?", 19, anchor="middle")
     rows = [("Any AI", "core rules: fill the gaps, invent nothing", TEAL),
             ("Image or video", "subject, setting, light, style, camera", TEAL),
-            ("App or agent", "opens app-prompts.md", TEAL),
+            ("App or agent", "opens app-agents.md", TEAL),
             ("Claude Opus 5.6", "up to four fixes for that model", RED)]
     for i, (k, v, color) in enumerate(rows):
         y = 26 + i * 100
