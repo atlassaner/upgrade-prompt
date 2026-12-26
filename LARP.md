@@ -13,3 +13,4 @@ One commit per line. No purpose whatsoever.
 9. Refused to invent what it was.
 10. Fought a trailing space.
 11. The trailing space won.
+12. Rested at a campfire. Restored 2 HP.
