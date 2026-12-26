@@ -3,3 +3,4 @@
 One commit per line. No purpose whatsoever.
 
 1. Entered the tavern.
+2. Asked the innkeeper for quests.
