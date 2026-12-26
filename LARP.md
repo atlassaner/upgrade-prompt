@@ -21,3 +21,4 @@ One commit per line. No purpose whatsoever.
 17. There were no conflicts. Suspicious.
 18. Reached the dragon. It wanted a code review.
 19. Approved the dragon.
+20. Returned to the tavern, 20 commits richer.
